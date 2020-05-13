@@ -1,4 +1,4 @@
-# Prevent users from signing in if their email address is not validated
+# Only allow users with a verified email address to sign in
 
 You can use the `onUserLoaded` hook to prevent a session from being created, eg:
 
